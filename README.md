@@ -4,7 +4,7 @@ I'm a physician who builds digital health tools. I've worked as a doctor in a ru
 
 **Now**
 - Public Health Informatics Fellow at **Africa CDC**
-- Digital health strategy consultant with **AHAC**
+- Digital health advisor with **MoH**
 - Founder and editor of the **[Digital Health Digest](https://digitalhealthdigest.africa)**, a newsletter on digital health in Africa
 
 **What I work on**
